@@ -8,7 +8,7 @@ I test web applications through the UI, API and database. These examples show ho
 | SQL | [Admissions queries](yan_chirv_SQL) join applicants to programs, calculate scores and filter by subject requirements. |
 | BDD | [CRM scenarios in Gherkin](Gherkin_Test_Cases_Automation) cover credit reports, debtor status changes and document removal. |
 | Python UI automation | [Selenium and pytest](AQA) cover login navigation, basket contents and product pricing. |
-| Python API automation | [HTTP client](https://github.com/YanCh99/api_tests_pet_project/blob/main/client/api_client.py) and [REST API practice examples](https://github.com/YanCh99/api_tests_pet_project/tree/main/practice) for reading, creating, updating and deleting objects. |
+| Python API automation | [REST API test project](https://github.com/YanCh99/api_tests_pet_project) with a [pytest suite](https://github.com/YanCh99/api_tests_pet_project/tree/main/api_tests) covering CRUD, negative cases and parameterized inputs. |
 | Embedded systems | [Arduino. Smart Cage — Dumb Bird](Arduino.%20Smart%20Cage%20%E2%80%94%20Dumb%20Bird) · IR commands, servo control, EEPROM recovery and a bench test plan. |
 
 ## Follow a UI test
