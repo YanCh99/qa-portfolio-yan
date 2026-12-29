@@ -6,9 +6,9 @@ I built this Arduino Uno prototype to operate my budgie’s cage door with two b
 | --- | --- |
 | ![Production Environment](Production%20Environment.jpg) | ![Enterprise Architecture](Enterprise%20Architecture.jpg) |
 
-| Product Owner Waiting for Release | Lead QA Engineer |
-| --- | --- |
-| ![Product Owner Waiting for Release](Product%20Owner%20Waiting%20for%20Release.jpg) | ![Lead QA Engineer](Lead%20QA%20Engineer.jpg) |
+| Product Owner Waiting for Release |
+| --- |
+| ![Product Owner Waiting for Release](Product%20Owner%20Waiting%20for%20Release.jpg) |
 
 ## From a button press to motion
 
