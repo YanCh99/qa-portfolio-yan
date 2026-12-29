@@ -1,5 +1,4 @@
-# Несколько примеров SQL-запросв, написанных во время прохождения курса =)
-
+-- MySQL coursework, admissions and achievement bonuses
 create table applicant as
 SELECT program.program_id, enrollee.enrollee_id, (sum(RESULT))AS itog
 FROM enrollee
@@ -11,7 +10,7 @@ JOIN enrollee_subject ON subject.subject_id = enrollee_subject.subject_id  and e
 GROUP BY 2, 1
 ORDER BY 1, itog DESC;
 
-delete from applicant 
+delete from applicant
 using applicant
 join (select program.program_id, enrollee.enrollee_id
 FROM enrollee
@@ -45,12 +44,13 @@ JOIN enrollee_subject ON subject.subject_id = enrollee_subject.subject_id  and e
 where result<min_result
 order by name_program, name_enrollee;
 
-select name_subject, (concat(left(name_question, 30),'...')) as Вопрос, 
+-- MySQL coursework, answer statistics by subject and question label
+select name_subject, (concat(left(name_question, 30),'...')) as Вопрос,
 (count(attempt_id)) as Всего_ответов, ROUND((sum(is_correct)/count(testing_id)*100),2) as Успешность
 from answer
 join testing t using (answer_id)
 join attempt using (attempt_id)
 join subject using(subject_id)
 join question q on q.question_id=t.question_id
-group by 2,1 
+group by 2,1
 order by 1, Успешность desc, 2;

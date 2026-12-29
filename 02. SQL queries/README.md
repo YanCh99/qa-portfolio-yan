@@ -1,6 +1,6 @@
 # SQL queries
 
-[Admissions](admissions.sql) · [Quiz results](quiz-results.sql) · [Original exercises](../yan_chirv_SQL)
+[SQL query examples](SQL-Query-Examples.sql) · Run each section against its own MySQL course database.
 
 ## Admissions
 

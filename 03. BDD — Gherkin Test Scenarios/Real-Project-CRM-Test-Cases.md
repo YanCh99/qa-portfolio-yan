@@ -1,8 +1,14 @@
-1)
-Feature: KZ_SOLVA_CRM_UI_000014
+# Real project examples — CRM smoke tests
+
+> **NDA notice** — Some project data has been replaced to protect confidential information.
+
+## Credit bureau report
+
+```gherkin
+Feature: CRM_UI_000014
 MmApplicationGroup:
 ManualExecutionMinutes: 3
-Owner: Chirvinski Yan
+Owner: QA team
 Status: TEST_CASE_READY
 TestLevel: SMOKE
 
@@ -22,25 +28,24 @@ Scenario: [UI] [CRM] Loan: Verify credit bureau report display (FCB)
      FROM fcb_summary
      WHERE credit_id={cr.id}
    ``
-  When: Go to https://[<env-domain>secure/new-admin/index.html#/loans/loan/{cr.id}]
+  When: Go to https://crm.example.com/loan/{cr.id}
   And: Verify the credit.id {cr.id} is displayed on the loan page
   When: Click 'Отчеты ПКБ' link in 'Риски' block
   And: Pop-up 'Отчеты ПКБ' appeared
   When: Click 'Платежеспособность' link
   Then: Value in 'Сумма ежемеячного взноса по действующим договорам' field match {mon_inst_owner}
+```
 
+## Change debtor status
 
-Feature: KZ_SOLVA_CRM_UI_000056
+```gherkin
+Feature: CRM_UI_000056
 MmApplicationGroup:
 ManualExecutionMinutes: 3
-Owner: Yan Chirvinski, Maryna Kirzner
+Owner: QA team
 Status: TEST_CASE_READY
 TestLevel: SMOKE
 
-
-
-
-2)
 Scenario: [UI] [CRM] Debtors: verify change status
    Given: Parameters:
    - Dropdown 'Новый' value {NEW}
@@ -56,10 +61,10 @@ Scenario: [UI] [CRM] Debtors: verify change status
     JOIN collector_credit cc ON c.id = cc.credit_id
     JOIN user_account ua ON user_account_id = ua.id
     WHERE cc.status = 'SENT_TO_COURT'
-    AND email LIKE 'automationslkz%' LIMIT 1
+    AND email LIKE 'test-user%' LIMIT 1
     ``
    When: Login to CRM with admin
-   And: Go to https://[<env-domain>/secure/new-admin/index.html#/debtors]
+   And: Go to https://crm.example.com/debtors
    And: Debtors page loaded
    When: Input {cr.id} in 'Заем' field
    And: Select value "Отправлено в суд" in the 'Статус' dropdown
@@ -77,17 +82,18 @@ Scenario: [UI] [CRM] Debtors: verify change status
     ORDER BY id DESC LIMIT 1
     ``
     And: Return credit status
-    
-    Feature: KZ_SOLVA_CRM_UI_000043
+```
+
+## Delete an identity scan
+
+```gherkin
+Feature: CRM_UI_000043
 MmApplicationGroup:
 ManualExecutionMinutes: 3
-Owner: Chirvinski Yan, Maryna Kirzner
+Owner: QA team
 Status: TEST_CASE_READY
 TestLevel: SMOKE
 
-
-
-3)
 Scenario: [UI] [CRM] Borrower: Verify delete file from scan identity field
   Given: Use following CRM roles:
          Administrator and Verifier
@@ -102,7 +108,7 @@ Scenario: [UI] [CRM] Borrower: Verify delete file from scan identity field
     ORDER BY RAND();
    ``
    When: Login to CRM with {role}
-   And: Go to https://[<env-domain>/secure/new-admin/index.html#/loans/borrower/{br.id}]
+   And: Go to https://crm.example.com/borrower/{br.id}
    And: The borrower ID is displayed on the page
    When: Click 'Показать' link in 'Скан удостоверения' field
    And: Pop-up appeared with the name of the document
@@ -113,3 +119,4 @@ Scenario: [UI] [CRM] Borrower: Verify delete file from scan identity field
     FROM borrower_files
     WHERE id = {file_id}
    ``
+```
