@@ -2,9 +2,9 @@
 
 I built this Arduino Uno prototype to operate my budgie’s cage door with two buttons on an infrared remote. A serial interface lets me test the same movement logic without the remote.
 
-| Production Environment | Enterprise Architecture | Product Owner (Valerka) Waiting for Release |
-| --- | --- | --- |
-| ![Production Environment](Production%20Environment.jpg) | ![Enterprise Architecture](Enterprise%20Architecture.jpg) | ![Product Owner (Valerka) Waiting for Release](Product%20Owner%20Waiting%20for%20Release.jpg) |
+| Production Environment | Enterprise Architecture | Product Owner | End User (Valerka) |
+| --- | --- | --- | --- |
+| ![Production Environment](Production%20Environment.jpg) | ![Enterprise Architecture](Enterprise%20Architecture.jpg) | ![Product Owner](Product%20Owner.jpg) | ![End User (Valerka)](End%20User%20%28Valerka%29.jpg) |
 
 ## From a button press to motion
 
