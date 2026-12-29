@@ -1,33 +1,10 @@
 # QA Engineering Portfolio
 
-I test web applications through the UI, API and database. These examples show how I document expected behavior, design checks and automate them in Python.
-
-| Area | Work sample |
+| Technical portfolio | What to explore |
 | --- | --- |
-| Manual testing | [Three checklist screenshots](qa-checklists.md) |
-| SQL | [Admissions queries](yan_chirv_SQL) join applicants to programs, calculate scores and filter by subject requirements. |
-| BDD | [CRM scenarios in Gherkin](Gherkin_Test_Cases_Automation) cover credit reports, debtor status changes and document removal. |
-| Python UI automation | [Selenium and pytest](AQA) cover login navigation, basket contents and product pricing. |
-| Python API automation | [REST API test project](https://github.com/YanCh99/api_tests_pet_project) with a [pytest suite](https://github.com/YanCh99/api_tests_pet_project/tree/main/api_tests) covering CRUD, negative cases and parameterized inputs. |
-| Embedded systems | [Arduino. Smart Cage — Dumb Bird](Arduino.%20Smart%20Cage%20%E2%80%94%20Dumb%20Bird) · IR commands, servo control, EEPROM recovery and a bench test plan. |
-
-## Follow a UI test
-
-Start with the [product tests](AQA/test_product_page.py). The guest test adds a product to the basket and checks its name and price. The [product page object](AQA/pages/product_page.py) implements the actions and assertions. [Locators](AQA/pages/locators.py) keep selectors in one place.
-
-## Run the UI suite
-
-Use Python 3.13 in a virtual environment. From the repository root, install the dependencies and list the tests.
-
-```bash
-python -m pip install -r AQA/requirements.txt
-python -m pytest AQA --collect-only -q
-```
-
-To run the tests, install Chrome and allow network access to the demo store. Some scenarios register test users.
-
-```bash
-python -m pytest AQA --language=en -v
-```
-
-The [browser fixture](AQA/conftest.py) opens a fresh Chrome session for each test.
+| [Manual Testing — Test Design & Checklists](01.%20Manual%20Testing%20%E2%80%94%20Test%20Design%20%26%20Checklists) | Credit reporting rules, boundary checks and execution evidence. |
+| [SQL queries](02.%20SQL%20queries) | MySQL joins, eligibility rules, bonus calculations and quiz statistics. |
+| [BDD — Gherkin Test Scenarios](03.%20BDD%20%E2%80%94%20Gherkin%20Test%20Scenarios) | CRM scenarios with role coverage and database checks. |
+| [Python Test Automation — UI & API Tests](04.%20Python%20Test%20Automation%20%E2%80%94%20UI%20%26%20API%20Tests) | Selenium page objects and a separate pytest suite for REST API testing. |
+| [AI-Powered QA Agent](05.%20AI-Powered%20QA%20Agent) | Project link pending. |
+| [Arduino. Smart Cage — Dumb Bird](06.%20Arduino.%20Smart%20Cage%20%E2%80%94%20Dumb%20Bird) | An infrared remote, a servo and a bench test plan for Valerka’s cage door. |
