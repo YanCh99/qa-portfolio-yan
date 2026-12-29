@@ -1,10 +1,14 @@
-# Remote-controlled cage door
+# Arduino. Smart Cage — Dumb Bird
 
 I built this Arduino Uno prototype to operate my budgie’s cage door with two buttons on an infrared remote. A serial interface lets me test the same movement logic without the remote.
 
-| Breadboard prototype | Early wiring sketch | The resident |
-| --- | --- | --- |
-| ![Uno, breadboard and remote](prototype.jpg) | ![Initial design on a whiteboard](design.jpg) | [![Yellow budgie on a perch](budgie.jpg)](closeup.jpg) |
+| Production Environment | Enterprise Architecture |
+| --- | --- |
+| ![Production Environment](Production%20Environment.jpg) | ![Enterprise Architecture](Enterprise%20Architecture.jpg) |
+
+| Product Owner Waiting for Release | Lead QA Engineer |
+| --- | --- |
+| ![Product Owner Waiting for Release](Product%20Owner%20Waiting%20for%20Release.jpg) | ![Lead QA Engineer](Lead%20QA%20Engineer.jpg) |
 
 ## From a button press to motion
 

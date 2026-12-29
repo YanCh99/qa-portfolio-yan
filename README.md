@@ -9,7 +9,7 @@ I test web applications through the UI, API and database. These examples show ho
 | BDD | [CRM scenarios in Gherkin](Gherkin_Test_Cases_Automation) cover credit reports, debtor status changes and document removal. |
 | Python UI automation | [Selenium and pytest](AQA) cover login navigation, basket contents and product pricing. |
 | Python API automation | [HTTP client](https://github.com/YanCh99/api_tests_pet_project/blob/main/client/api_client.py) and [REST API practice examples](https://github.com/YanCh99/api_tests_pet_project/tree/main/practice) for reading, creating, updating and deleting objects. |
-| Embedded systems | [Arduino cage door](Arduino) · IR commands, servo control, EEPROM recovery and a bench test plan. |
+| Embedded systems | [Arduino. Smart Cage — Dumb Bird](Arduino.%20Smart%20Cage%20%E2%80%94%20Dumb%20Bird) · IR commands, servo control, EEPROM recovery and a bench test plan. |
 
 ## Follow a UI test
 
